@@ -129,7 +129,7 @@ function f() {
       fi
       tmux switch-client -t $session
     fi
-  elif [[ -n ${REX_SESSION:-} ]]; then
+  elif [[ -n ${REX_BLOCK:-} ]]; then
     dir=$(ghq list --full-path --exact "$project") || return
     [[ -d "$dir" ]] || return 1
     repository=${dir##*/}

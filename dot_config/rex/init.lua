@@ -64,7 +64,7 @@ trap 'exit 0' HUP INT TERM
 # 選択要求が失敗しても、閲覧用のタブは残す。
 focus_script="${XDG_CONFIG_HOME:-$HOME/.config}/rex/focus_copy_window.lua"
 "$REX_BIN_DIR/rex" do "$focus_script" \
-    "session_id=$REX_SESSION" "block_id=$REX_BLOCK" "client_id=$2" >/dev/null || true
+    "session_id=$3" "block_id=$REX_BLOCK" "client_id=$2" >/dev/null || true
 nvim --clean -n -R \
     --cmd 'set nomodeline clipboard=unnamedplus' \
     --cmd 'if has("linux") | let g:clipboard = "osc52" | endif' \
@@ -75,7 +75,7 @@ nvim --clean -n -R \
     -c 'normal! G$' \
     "$capture"
 "$REX_BIN_DIR/rex" focus "$1" >/dev/null
-]], "rex-copy-mode", ctx.block_id, ctx.client_id },
+]], "rex-copy-mode", ctx.block_id, ctx.client_id, ctx.session_id },
                 },
             },
         }
