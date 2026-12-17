@@ -5,7 +5,14 @@ bun = "latest"
 deno = "latest"
 ghq = "latest"
 go = "latest"
+hunk = "0.22.0"
 java = "latest"
-node = "latest"
+node = "26.14.0"
+"npm:@github/copilot" = "latest"
+"npm:difit" = "latest"
 ruby = "latest"
 terraform = "latest"
+uv = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node"]
