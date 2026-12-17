@@ -11,3 +11,7 @@
 
 docs / README も同様に、issue 参照・経緯・マイグレーション履歴は書かず、
 最新仕様のスナップショットだけを書く。
+
+## ブラウザ操作
+
+ブラウザ操作は `agent-browser` スキル（agent-browser CLI）で行う。
